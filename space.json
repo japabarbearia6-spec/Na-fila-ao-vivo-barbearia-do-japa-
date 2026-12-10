@@ -1,0 +1,9 @@
+{
+  "description": "A complete live queue and booking system for Barbearia do Japa barbershop, where clients join the queue themselves and the barber only calls the next client",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Fila Completa Barbearia do Japa",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "fila-completa-barbearia-do-japa"
+}
